@@ -1,0 +1,6 @@
+tenure_group,not_churned_count,churned_count,total,churn_rate_pct
+Champion,196,13,209,6.22
+Loyal,169,33,202,16.337
+New,164,154,318,48.428
+Regular,212,56,268,20.896
+UNKNOWN,3,0,3,0.0
