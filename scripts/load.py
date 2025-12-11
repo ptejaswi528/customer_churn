@@ -237,7 +237,7 @@ def load_to_supabase(staged_path: str, table_name: str = "telco_data", batch_siz
 # -------------------------------------------------------
 if __name__ == "__main__":
     # Path relative to the script location
-    staged_csv_path = os.path.join("..", "data", "staged", "telco_transformed.csv")
+    staged_csv_path = os.path.join("..", "data", "staged", "churn_transformed.csv")
     create_table_if_not_exists()  # Ensure table exists
     load_to_supabase(staged_csv_path)
  
